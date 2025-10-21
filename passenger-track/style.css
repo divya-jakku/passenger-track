@@ -1,0 +1,99 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+  background-image: url('https://png.pngtree.com/background/20230427/original/pngtree-bus-stop-in-a-forest-picture-image_2498335.jpg');
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-start;
+  padding: 2rem;
+  color:snow;
+  height: 100vh;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  top:0; left:0;
+  width:100%; height:100%;
+  background: rgba(0,0,0,0.45);
+  z-index: -1;
+}
+
+.container {
+  background: rgba(10, 25, 25, 0.6);
+  padding: 2rem 2.5rem;
+  border-radius: 18px;
+  text-align: center;
+  max-width: 400px;
+  width: 90%;
+}
+
+h1 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: springgreen;
+}
+
+h2 {
+  margin-top: 1.2rem;
+  font-size: 1.2rem;
+  color: seashell;
+}
+
+.counter-display {
+  font-size: 4rem;
+  font-weight: bold;
+  margin: 1rem 0;
+  color: gold;
+}
+
+.buttons {
+  margin: 1.5rem 0;
+}
+
+button {
+  border: none;
+  padding: 0.8rem 1.5rem;
+  margin: 0 10px;
+  font-size: 1rem;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+/* Increment button */
+#increment-btn {
+  background-color: seagreen;
+  color: seashell;
+}
+
+#increment-btn:hover {
+  background-color: seagreen;
+  transform: scale(1.05);
+}
+
+/* Save button */
+#save-btn {
+  background-color: teal;
+  color: seashell;
+}
+
+#save-btn:hover {
+  background-color: goldenrod;
+  transform: scale(1.05);
+}
+
+/* Reset button */
+.reset {
+  background-color: crimson;
+  color: seashell;
+}
+
+.reset:hover {
+  background-color: red;
+  transform: scale(1.05);
+}

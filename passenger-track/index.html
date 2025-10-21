@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Passenger Track</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>PassenTrack</h1>
+
+    <div class="counter-display" id="count">0</div>
+
+    <div class="buttons">
+      <button id="increment-btn">Increment</button><br><br>
+      <button id="save-btn">Save</button>
+      <button id="reset-btn" class="reset">Reset</button>
+    </div>
+
+    <h2>Saved Counts</h2>
+    <p id="saved-counts">Awaiting First Entry...</p>
+  </div>
+
+  <script>
+    let count = 0;
+    const countDisplay = document.getElementById("count");
+    const savedCountsDisplay = document.getElementById("saved-counts");
+
+    // Increment button
+    document.getElementById("increment-btn").addEventListener("click", () => {
+      count++;
+      countDisplay.textContent = count;
+    });
+
+    // Save button
+    document.getElementById("save-btn").addEventListener("click", () => {
+      if (count === 0) return;
+
+      if (savedCountsDisplay.textContent === "Awaiting First Entry...") {
+        savedCountsDisplay.textContent = count;
+      } 
+      else {
+        savedCountsDisplay.textContent += " - " + count;
+      }
+      count = 0;
+      countDisplay.textContent = count;
+    });
+
+    // Reset button
+    document.getElementById("reset-btn").addEventListener("click", () => {
+      count = 0;
+      countDisplay.textContent = count;
+      savedCountsDisplay.textContent = "Awaiting First Entry...";
+    });
+  </script>
+</body>
+</html>
